@@ -1,0 +1,4 @@
+interface:
+  display_name: "DDD Harness"
+  short_description: "用 DDD 原则约束复杂业务代码"
+  default_prompt: "Use $ddd-harness 按 DDD 原则建模、审查或重构业务领域代码。"
